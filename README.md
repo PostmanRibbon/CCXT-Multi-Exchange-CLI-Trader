@@ -28,4 +28,4 @@ Whether you are managing spot portfolios or trading complex futures contracts, t
 Ready to start trading from your terminal? Head over to the releases page to download the latest version for your operating system.
 
 👉 **[Download CCXT-Multi-Exchange-CLI-Trader Releases](../../releases)**
-                                           
+                                            
